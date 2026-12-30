@@ -38,6 +38,3 @@ VITE_API_URL=https://dummyjson.com/products
 - `npm run preview` — preview the production build
 - `npm run lint` — run Oxlint
 
-## Author
-
-Built by [Shirjan Baral](https://github.com/shirjalbaral)
