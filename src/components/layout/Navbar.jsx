@@ -52,7 +52,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-3 px-4 py-4 sm:gap-4 lg:px-8">
         <Link to="/" className="flex items-center gap-2 text-primary-600">
           <img
-            src="https://github.com/shirjalbaral.png"
+            src="https://cdn.dribbble.com/userupload/15035996/file/original-e96458c9b27d9d2b0ca5486faaa1e06a.jpg"
             alt="AstraVerse logo"
             className="h-9 w-9 rounded-lg object-cover"
           />

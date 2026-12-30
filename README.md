@@ -40,4 +40,4 @@ VITE_API_URL=https://dummyjson.com/products
 
 ## Author
 
-Built by [Shirjal Baral](https://github.com/shirjalbaral)
+Built by [Shirjan Baral](https://github.com/shirjalbaral)

@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="col-span-2 space-y-3 lg:col-span-1">
           <Link to="/" className="flex items-center gap-2 text-cream">
             <img
-              src="https://github.com/shirjalbaral.png"
+              src="https://cdn.dribbble.com/userupload/15035996/file/original-e96458c9b27d9d2b0ca5486faaa1e06a.jpg"
               alt="AstraVerse logo"
               className="h-8 w-8 rounded-lg object-cover"
             />
@@ -75,7 +75,7 @@ export default function Footer() {
           rel="noopener noreferrer"
           className="font-medium text-cream/80 hover:text-cream hover:underline"
         >
-          Shirjal Baral
+          Shirjan Baral
         </a>
       </div>
     </footer>
