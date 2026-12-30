@@ -2,8 +2,8 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const AuthContext = createContext(null)
 
-const USERS_KEY = 'shopverse_users'
-const SESSION_KEY = 'shopverse_session'
+const USERS_KEY = 'astraverse_users'
+const SESSION_KEY = 'astraverse_session'
 
 function readJSON(key, fallback) {
   try {

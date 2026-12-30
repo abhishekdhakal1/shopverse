@@ -6,7 +6,6 @@ import {
   LogOut,
   Menu,
   Search,
-  ShoppingBag,
   ShoppingCart,
   User,
   X,
@@ -52,10 +51,12 @@ export default function Navbar() {
 
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-3 px-4 py-4 sm:gap-4 lg:px-8">
         <Link to="/" className="flex items-center gap-2 text-primary-600">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary-500 text-cream">
-            <ShoppingBag size={20} />
-          </span>
-          <span className="text-xl font-bold tracking-tight">Shopverse</span>
+          <img
+            src="https://github.com/shirjalbaral.png"
+            alt="AstraVerse logo"
+            className="h-9 w-9 rounded-lg object-cover"
+          />
+          <span className="text-xl font-bold tracking-tight">AstraVerse</span>
         </Link>
 
         <form

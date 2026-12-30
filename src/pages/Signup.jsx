@@ -42,7 +42,7 @@ export default function Signup() {
   }
 
   return (
-    <AuthCard title="Create your account" subtitle="Join Shopverse for a smarter shopping experience.">
+    <AuthCard title="Create your account" subtitle="Join AstraVerse for a smarter shopping experience.">
       <form onSubmit={handleSubmit} noValidate className="space-y-4">
         {formError && (
           <p className="flex items-center gap-2 rounded-lg bg-sale-50 px-3 py-2 text-sm text-sale-500">

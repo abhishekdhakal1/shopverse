@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { AtSign, Globe2, Share2, ShoppingBag } from 'lucide-react'
+import { AtSign, Globe2, Share2 } from 'lucide-react'
 import { useAuth } from '../../context/AuthContext'
 
 export default function Footer() {
@@ -10,10 +10,12 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="col-span-2 space-y-3 lg:col-span-1">
           <Link to="/" className="flex items-center gap-2 text-cream">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-cream/10">
-              <ShoppingBag size={18} />
-            </span>
-            <span className="text-lg font-bold">Shopverse</span>
+            <img
+              src="https://github.com/shirjalbaral.png"
+              alt="AstraVerse logo"
+              className="h-8 w-8 rounded-lg object-cover"
+            />
+            <span className="text-lg font-bold">AstraVerse</span>
           </Link>
           <p className="max-w-xs text-sm text-cream/70">
             Your one-stop shop for quality products across every category. Smart shopping for
@@ -66,7 +68,15 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-cream/10 px-4 py-4 text-center text-xs text-cream/60 lg:px-8">
-        © {new Date().getFullYear()} Shopverse. All rights reserved.
+        © {new Date().getFullYear()} AstraVerse. All rights reserved. · Built by{' '}
+        <a
+          href="https://github.com/shirjalbaral"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-cream/80 hover:text-cream hover:underline"
+        >
+          Shirjal Baral
+        </a>
       </div>
     </footer>
   )

@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const CartContext = createContext(null)
 
-const CART_KEY = 'shopverse_cart'
+const CART_KEY = 'astraverse_cart'
 const TAX_RATE = 0.08 // 8% flat tax, applied to subtotal
 
 function readCart() {

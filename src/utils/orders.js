@@ -1,4 +1,4 @@
-const ORDERS_KEY = 'shopverse_orders'
+const ORDERS_KEY = 'astraverse_orders'
 
 function readOrders() {
   try {

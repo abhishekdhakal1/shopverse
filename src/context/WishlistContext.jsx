@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const WishlistContext = createContext(null)
 
-const WISHLIST_KEY = 'shopverse_wishlist'
+const WISHLIST_KEY = 'astraverse_wishlist'
 
 function readWishlist() {
   try {

@@ -1,4 +1,4 @@
-# ShopVerse
+# AstraVerse
 
 A clean, minimalist e-commerce website built with React, Vite, and Tailwind CSS. Product data is fetched dynamically from an API, with authentication, cart, and a user dashboard handled client-side.
 
@@ -37,3 +37,7 @@ VITE_API_URL=https://dummyjson.com/products
 - `npm run build` — build for production
 - `npm run preview` — preview the production build
 - `npm run lint` — run Oxlint
+
+## Author
+
+Built by [Shirjal Baral](https://github.com/shirjalbaral)
