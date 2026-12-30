@@ -1,18 +1,39 @@
 # ShopVerse
 
-A clean, minimalist e-commerce website built with React + Vite.
+A clean, minimalist e-commerce website built with React, Vite, and Tailwind CSS. Product data is fetched dynamically from an API, with authentication, cart, and a user dashboard handled client-side.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Tech Stack
 
-Currently, two official plugins are available:
+- React 19 + Vite
+- Tailwind CSS
+- React Router DOM
+- Lucide React (icons)
+- Axios
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Authentication** — Login & Signup pages with form validation
+- **Routing** — Home, Product Listing, Product Detail, Cart, Checkout, Login, Signup, User Dashboard
+- **Dashboard** — Profile overview, order history, saved items/wishlist, logout
+- **Cart** — Add/remove items, update quantity, subtotal/tax/total calculation, persisted in `localStorage`
+- **Search & Filter** — Live search bar, category filters, price sorting
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Create a `.env` file in the project root to configure the product API:
+
+```bash
+VITE_API_URL=https://dummyjson.com/products
+```
+
+## Scripts
+
+- `npm run dev` — start the development server
+- `npm run build` — build for production
+- `npm run preview` — preview the production build
+- `npm run lint` — run Oxlint

@@ -34,3 +34,7 @@ Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
+# Internal tooling / agent configs (not part of the app)
+.github/
+chatmodes/
